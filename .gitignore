@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+.omc/
+.sisyphus/
+.idea/
+.codex/
+
+# Windows reserved names (prevent accidental creation)
+nul
+NUL
