@@ -301,7 +301,7 @@ npm uninstall -g oh-my-codex
 
 ```bash
 # In Codex:
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -824,7 +824,7 @@ Expected timeline: Q1 2026
 
 ### Stay Updated
 
-- Watch the [GitHub repository](https://github.com/Yeachan-Heo/oh-my-codex) for announcements
+- Watch the [GitHub repository](https://github.com/sigridjineth/oh-my-codex) for announcements
 - Check [CHANGELOG.md](../CHANGELOG.md) for detailed release notes
 - Join discussions in GitHub Issues
 
@@ -952,7 +952,7 @@ A: Keywords are explicit shortcuts. Natural language triggers auto-detection. Bo
 - **See all commands**: Run `/oh-my-codex:help`
 - **View real-time status**: Run `/oh-my-codex:hud setup`
 - **Review detailed changelog**: See [CHANGELOG.md](../CHANGELOG.md)
-- **Report bugs**: [GitHub Issues](https://github.com/Yeachan-Heo/oh-my-codex/issues)
+- **Report bugs**: [GitHub Issues](https://github.com/sigridjineth/oh-my-codex/issues)
 
 ---
 

@@ -4,15 +4,14 @@
 
 [![npm version](https://img.shields.io/npm/v/oh-my-codex?color=cb3837)](https://www.npmjs.com/package/oh-my-codex)
 [![npm downloads](https://img.shields.io/npm/dm/oh-my-codex?color=blue)](https://www.npmjs.com/package/oh-my-codex)
-[![GitHub stars](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=flat&color=yellow)](https://github.com/Yeachan-Heo/oh-my-codex/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/sigridjineth/oh-my-codex?style=flat&color=yellow)](https://github.com/sigridjineth/oh-my-codex/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-red?style=flat&logo=github)](https://github.com/sponsors/Yeachan-Heo)
 
 **Điều phối đa tác tử cho Codex. Không cần thời gian làm quen.**
 
 *Đừng học Codex. Cứ dùng OMC.*
 
-[Bắt đầu nhanh](#bắt-đầu-nhanh) • [Tài liệu](https://yeachan-heo.github.io/oh-my-codex-website) • [Hướng dẫn di chuyển](docs/MIGRATION.md)
+[Bắt đầu nhanh](#bắt-đầu-nhanh) • [Tài liệu](https://sigridjineth.github.io/oh-my-codex-website) • [Hướng dẫn di chuyển](docs/MIGRATION.md)
 
 ---
 
@@ -20,7 +19,7 @@
 
 **Bước 1: Cài đặt**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -102,7 +101,7 @@ Nếu gặp sự cố sau khi cập nhật, hãy xóa cache plugin cũ:
 ## Tính năng
 
 ### Các chế độ điều phối
-Nhiều chiến lược cho nhiều tình huống — từ điều phối dựa trên Team đến refactor tiết kiệm token. [Tìm hiểu thêm →](https://yeachan-heo.github.io/oh-my-codex-website/docs.html#execution-modes)
+Nhiều chiến lược cho nhiều tình huống — từ điều phối dựa trên Team đến refactor tiết kiệm token. [Tìm hiểu thêm →](https://sigridjineth.github.io/oh-my-codex-website/docs.html#execution-modes)
 
 | Mode | Nó là gì | Dùng cho |
 |------|------------|---------|
@@ -191,7 +190,7 @@ Hành vi tag:
 
 - **[Tham chiếu đầy đủ](docs/REFERENCE.md)** - Tài liệu đầy đủ về tính năng
 - **[Theo dõi hiệu năng](docs/PERFORMANCE-MONITORING.md)** - Theo dõi tác tử, gỡ lỗi và tối ưu
-- **[Website](https://yeachan-heo.github.io/oh-my-codex-website)** - Hướng dẫn tương tác và ví dụ
+- **[Website](https://sigridjineth.github.io/oh-my-codex-website)** - Hướng dẫn tương tác và ví dụ
 - **[Hướng dẫn di chuyển](docs/MIGRATION.md)** - Nâng cấp từ v2.x
 - **[Kiến trúc](docs/ARCHITECTURE.md)** - Cách nó hoạt động phía sau
 
@@ -231,24 +230,4 @@ MIT
 
 ## Lịch sử sao
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#Yeachan-Heo/oh-my-codex&type=date&legend=top-left)
-
-## 💖 Ủng hộ dự án này
-
-Nếu Oh-My-Codex giúp ích cho quy trình làm việc của bạn, hãy cân nhắc tài trợ:
-
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge&logo=github)](https://github.com/sponsors/Yeachan-Heo)
-
-### Vì sao nên tài trợ?
-
-- Duy trì phát triển liên tục
-- Hỗ trợ ưu tiên cho nhà tài trợ
-- Ảnh hưởng đến lộ trình & tính năng
-- Góp phần duy trì mã nguồn mở miễn phí
-
-### Những cách khác để hỗ trợ
-
-- ⭐ Star repo
-- 🐛 Báo lỗi
-- 💡 Đề xuất tính năng
-- 📝 Đóng góp code
+[![Star History Chart](https://api.star-history.com/svg?repos=sigridjineth/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#sigridjineth/oh-my-codex&type=date&legend=top-left)

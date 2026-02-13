@@ -338,7 +338,7 @@ Visit the platform to:
 | Resource | Description | Link |
 |----------|-------------|------|
 | Codex Discord | Community support and tips | [discord.gg/anthropic](https://discord.gg/anthropic) |
-| OMC GitHub Issues | Bug reports and feature requests | [GitHub Issues](https://github.com/Yeachan-Heo/oh-my-codex/issues) |
+| OMC GitHub Issues | Bug reports and feature requests | [GitHub Issues](https://github.com/sigridjineth/oh-my-codex/issues) |
 | Anthropic Documentation | Official Claude documentation | [docs.anthropic.com](https://docs.anthropic.com) |
 
 ### Model Performance Benchmarks

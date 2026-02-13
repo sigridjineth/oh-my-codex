@@ -1074,7 +1074,7 @@ Note: Analytics help you understand where tokens are going and optimize your usa
 
 **Method 1: Plugin Marketplace (Recommended)**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -1085,7 +1085,7 @@ npm install -g oh-my-codex
 
 **Method 3: Manual Git Clone**
 ```bash
-git clone https://github.com/Yeachan-Heo/oh-my-codex.git
+git clone https://github.com/sigridjineth/oh-my-codex.git
 cd oh-my-codex
 npm install && npm run build
 ```
@@ -1103,7 +1103,7 @@ Note: Plugin marketplace is the easiest - one command and you're done.
 
 **Step 1: Install**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -1184,12 +1184,12 @@ Note: Matching the right mode to the task type is key to getting the most out of
 
 **GitHub Repository**
 ```
-github.com/Yeachan-Heo/oh-my-codex
+github.com/sigridjineth/oh-my-codex
 ```
 
 **Website & Documentation**
 ```
-yeachan-heo.github.io/oh-my-codex-website
+sigridjineth.github.io/oh-my-codex-website
 ```
 
 **NPM Package**
@@ -1240,12 +1240,12 @@ Note: Thank you for attending! Feel free to reach out via GitHub issues for any 
 Zero learning curve. Maximum power.
 
 ```
-github.com/Yeachan-Heo/oh-my-codex
+github.com/sigridjineth/oh-my-codex
 ```
 
 **Get Started Now:**
 ```
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 autopilot: build something amazing
 ```

@@ -4,15 +4,14 @@
 
 [![npm version](https://img.shields.io/npm/v/oh-my-codex?color=cb3837)](https://www.npmjs.com/package/oh-my-codex)
 [![npm downloads](https://img.shields.io/npm/dm/oh-my-codex?color=blue)](https://www.npmjs.com/package/oh-my-codex)
-[![GitHub stars](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=flat&color=yellow)](https://github.com/Yeachan-Heo/oh-my-codex/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/sigridjineth/oh-my-codex?style=flat&color=yellow)](https://github.com/sigridjineth/oh-my-codex/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-red?style=flat&logo=github)](https://github.com/sponsors/Yeachan-Heo)
 
 **Codex のためのマルチエージェント・オーケストレーション。学習コストゼロ。**
 
 *Codex を学ぶ必要はありません。OMC を使うだけ。*
 
-[はじめる](#クイックスタート) • [ドキュメント](https://yeachan-heo.github.io/oh-my-codex-website) • [移行ガイド](docs/MIGRATION.md)
+[はじめる](#クイックスタート) • [ドキュメント](https://sigridjineth.github.io/oh-my-codex-website) • [移行ガイド](docs/MIGRATION.md)
 
 ---
 
@@ -20,7 +19,7 @@
 
 **ステップ 1: インストール**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -77,7 +76,7 @@ autopilot: build a REST API for managing tasks
 ## 機能
 
 ### 実行モード
-用途に応じた複数の戦略 - 完全自律ビルドからトークン効率の良いリファクタリングまで。[詳しくはこちら →](https://yeachan-heo.github.io/oh-my-codex-website/docs.html#execution-modes)
+用途に応じた複数の戦略 - 完全自律ビルドからトークン効率の良いリファクタリングまで。[詳しくはこちら →](https://sigridjineth.github.io/oh-my-codex-website/docs.html#execution-modes)
 
 | モード | スピード | 用途 |
 |------|-------|------|
@@ -194,7 +193,7 @@ export OMC_SLACK_WEBHOOK_URL="your_webhook_url"
 
 - **[完全リファレンス](docs/REFERENCE.md)** - 全機能の詳細ドキュメント
 - **[パフォーマンス監視](docs/PERFORMANCE-MONITORING.md)** - エージェント追跡、デバッグ、最適化
-- **[ウェブサイト](https://yeachan-heo.github.io/oh-my-codex-website)** - インタラクティブガイドと例
+- **[ウェブサイト](https://sigridjineth.github.io/oh-my-codex-website)** - インタラクティブガイドと例
 - **[移行ガイド](docs/MIGRATION.md)** - v2.x からのアップグレード
 - **[アーキテクチャ](docs/ARCHITECTURE.md)** - 内部の仕組み
 
@@ -234,24 +233,4 @@ MIT
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#Yeachan-Heo/oh-my-codex&type=date&legend=top-left)
-
-## 💖 このプロジェクトを支援
-
-Oh-My-Codex があなたのワークフローに役立っているなら、スポンサーをご検討ください:
-
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge&logo=github)](https://github.com/sponsors/Yeachan-Heo)
-
-### スポンサーになる理由は?
-
-- 開発を活発に保つ
-- スポンサー向け優先サポート
-- ロードマップと機能に影響力
-- 無料オープンソースの維持を支援
-
-### その他の協力方法
-
-- ⭐ リポジトリにスター
-- 🐛 バグ報告
-- 💡 機能提案
-- 📝 コード貢献
+[![Star History Chart](https://api.star-history.com/svg?repos=sigridjineth/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#sigridjineth/oh-my-codex&type=date&legend=top-left)

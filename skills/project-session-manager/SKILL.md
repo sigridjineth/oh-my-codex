@@ -45,7 +45,7 @@ Supported formats:
 {
   "aliases": {
     "omc": {
-      "repo": "Yeachan-Heo/oh-my-codex",
+      "repo": "sigridjineth/oh-my-codex",
       "local": "~/Workspace/oh-my-codex",
       "default_base": "main"
     }
@@ -539,7 +539,7 @@ if [[ ! -f ~/.psm/projects.json ]]; then
 {
   "aliases": {
     "omc": {
-      "repo": "Yeachan-Heo/oh-my-codex",
+      "repo": "sigridjineth/oh-my-codex",
       "local": "~/Workspace/oh-my-codex",
       "default_base": "main"
     }

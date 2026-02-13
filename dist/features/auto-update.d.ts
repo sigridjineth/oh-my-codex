@@ -12,10 +12,10 @@
 import { TaskTool } from '../hooks/beads-context/types.js';
 import type { NotificationConfig } from '../notifications/types.js';
 /** GitHub repository information */
-export declare const REPO_OWNER = "Yeachan-Heo";
+export declare const REPO_OWNER = "sigridjineth";
 export declare const REPO_NAME = "oh-my-codex";
-export declare const GITHUB_API_URL = "https://api.github.com/repos/Yeachan-Heo/oh-my-codex";
-export declare const GITHUB_RAW_URL = "https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex";
+export declare const GITHUB_API_URL = "https://api.github.com/repos/sigridjineth/oh-my-codex";
+export declare const GITHUB_RAW_URL = "https://raw.githubusercontent.com/sigridjineth/oh-my-codex";
 /** Installation paths (respects CODEX_CONFIG_DIR env var) */
 export declare const CODEX_CONFIG_DIR: string;
 export declare const VERSION_FILE: string;

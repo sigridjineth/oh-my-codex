@@ -91,11 +91,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Yeachan-Heo/oh-my-codex.git"
+    "url": "git+https://github.com/sigridjineth/oh-my-codex.git"
   },
-  "homepage": "https://github.com/Yeachan-Heo/oh-my-codex#readme",
+  "homepage": "https://github.com/sigridjineth/oh-my-codex#readme",
   "bugs": {
-    "url": "https://github.com/Yeachan-Heo/oh-my-codex/issues"
+    "url": "https://github.com/sigridjineth/oh-my-codex/issues"
   },
   "author": "Yeachan Heo",
   "license": "MIT",

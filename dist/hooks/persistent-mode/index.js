@@ -439,7 +439,7 @@ export async function checkPersistentModes(sessionId, directory, stopContext // 
     const workingDir = resolveToWorktreeRoot(directory);
     // CRITICAL: Never block context-limit stops.
     // Blocking these causes a deadlock where Codex cannot compact.
-    // See: https://github.com/Yeachan-Heo/oh-my-codex/issues/213
+    // See: https://github.com/sigridjineth/oh-my-codex/issues/213
     if (isContextLimitStop(stopContext)) {
         return {
             shouldBlock: false,

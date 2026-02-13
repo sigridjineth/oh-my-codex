@@ -184,8 +184,8 @@ Tip: Run /omc-setup to configure OMC properly.
 
 ## Need More Help?
 
-- **README**: https://github.com/Yeachan-Heo/oh-my-codex
-- **Issues**: https://github.com/Yeachan-Heo/oh-my-codex/issues
+- **README**: https://github.com/sigridjineth/oh-my-codex
+- **Issues**: https://github.com/sigridjineth/oh-my-codex/issues
 
 ---
 

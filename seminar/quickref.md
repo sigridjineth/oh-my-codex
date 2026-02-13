@@ -1,9 +1,9 @@
 # oh-my-codex Quick Reference Card
-**v3.6.3 | github.com/Yeachan-Heo/oh-my-codex**
+**v3.6.3 | github.com/sigridjineth/oh-my-codex**
 
 ## Install
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 /oh-my-codex:omc-setup
 ```
@@ -129,9 +129,9 @@ Before claiming completion:
 - **LSP diagnostics:** Full project type checking with `lsp_diagnostics_directory`
 
 ## Resources
-- **GitHub:** github.com/Yeachan-Heo/oh-my-codex
+- **GitHub:** github.com/sigridjineth/oh-my-codex
 - **Docs:** /docs/REFERENCE.md
-- **Website:** yeachan-heo.github.io/oh-my-codex-website
+- **Website:** sigridjineth.github.io/oh-my-codex-website
 - **NPM:** `npm i -g oh-my-codex`
 - **Discord:** (community support - link in GitHub)
 

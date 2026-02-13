@@ -381,7 +381,7 @@ Examples:
 
     // Generate config content
     const configContent = `// Oh-My-Codex Configuration
-// See: https://github.com/Yeachan-Heo/oh-my-codex for documentation
+// See: https://github.com/sigridjineth/oh-my-codex for documentation
 {
   "$schema": "./sisyphus-schema.json",
 

@@ -138,7 +138,7 @@ Use Codex through IDE integrations (VS Code extension) which may handle IME bett
 ## Related Issues
 
 ### oh-my-codex
-- [#344](https://github.com/Yeachan-Heo/oh-my-codex/issues/344) - Korean IME input invisible in input field
+- [#344](https://github.com/sigridjineth/oh-my-codex/issues/344) - Korean IME input invisible in input field
 
 ### anthropics/codex
 - [#22732](https://github.com/anthropics/codex/issues/22732) - Korean IME: Characters completely invisible during composition

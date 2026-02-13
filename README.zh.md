@@ -4,15 +4,14 @@
 
 [![npm version](https://img.shields.io/npm/v/oh-my-codex?color=cb3837)](https://www.npmjs.com/package/oh-my-codex)
 [![npm downloads](https://img.shields.io/npm/dm/oh-my-codex?color=blue)](https://www.npmjs.com/package/oh-my-codex)
-[![GitHub stars](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=flat&color=yellow)](https://github.com/Yeachan-Heo/oh-my-codex/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/sigridjineth/oh-my-codex?style=flat&color=yellow)](https://github.com/sigridjineth/oh-my-codex/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-red?style=flat&logo=github)](https://github.com/sponsors/Yeachan-Heo)
 
 **Codex 的多智能体编排系统。零学习曲线。**
 
 *无需学习 Codex，直接使用 OMC。*
 
-[快速开始](#快速开始) • [文档](https://yeachan-heo.github.io/oh-my-codex-website) • [迁移指南](docs/MIGRATION.md)
+[快速开始](#快速开始) • [文档](https://sigridjineth.github.io/oh-my-codex-website) • [迁移指南](docs/MIGRATION.md)
 
 ---
 
@@ -20,7 +19,7 @@
 
 **第一步：安装**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -77,7 +76,7 @@ autopilot: build a REST API for managing tasks
 ## 功能特性
 
 ### 执行模式
-针对不同场景的多种策略 - 从全自动构建到 token 高效重构。[了解更多 →](https://yeachan-heo.github.io/oh-my-codex-website/docs.html#execution-modes)
+针对不同场景的多种策略 - 从全自动构建到 token 高效重构。[了解更多 →](https://sigridjineth.github.io/oh-my-codex-website/docs.html#execution-modes)
 
 | 模式 | 速度 | 适用场景 |
 |------|-------|---------|
@@ -194,7 +193,7 @@ export OMC_SLACK_WEBHOOK_URL="your_webhook_url"
 
 - **[完整参考](docs/REFERENCE.md)** - 完整功能文档
 - **[性能监控](docs/PERFORMANCE-MONITORING.md)** - 智能体追踪、调试和优化
-- **[网站](https://yeachan-heo.github.io/oh-my-codex-website)** - 交互式指南和示例
+- **[网站](https://sigridjineth.github.io/oh-my-codex-website)** - 交互式指南和示例
 - **[迁移指南](docs/MIGRATION.md)** - 从 v2.x 升级
 - **[架构](docs/ARCHITECTURE.md)** - 底层工作原理
 
@@ -234,24 +233,4 @@ MIT
 
 ## Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#Yeachan-Heo/oh-my-codex&type=date&legend=top-left)
-
-## 💖 支持本项目
-
-如果 Oh-My-Codex 帮助了你的工作流，请考虑赞助：
-
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge&logo=github)](https://github.com/sponsors/Yeachan-Heo)
-
-### 为什么赞助？
-
-- 保持项目活跃开发
-- 赞助者获得优先支持
-- 影响路线图和功能
-- 帮助维护自由开源
-
-### 其他帮助方式
-
-- ⭐ 为仓库加星
-- 🐛 报告问题
-- 💡 提出功能建议
-- 📝 贡献代码
+[![Star History Chart](https://api.star-history.com/svg?repos=sigridjineth/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#sigridjineth/oh-my-codex&type=date&legend=top-left)

@@ -109,7 +109,7 @@ There are two supported install paths.
 Some Codex builds expose plugin marketplace commands.
 
 ```bash
-codex plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+codex plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 codex plugin install oh-my-codex
 ```
 
@@ -125,7 +125,7 @@ If your Codex CLI does not provide `codex plugin ...`, use Option B.
 ### Option B: CLI install from source (works across more Codex builds)
 
 ```bash
-git clone https://github.com/Yeachan-Heo/oh-my-codex.git
+git clone https://github.com/sigridjineth/oh-my-codex.git
 cd oh-my-codex
 npm install
 npm run build

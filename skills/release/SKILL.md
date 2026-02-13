@@ -58,7 +58,7 @@ gh release create v<version> --title "v<version> - <title>" --notes "<release no
 
 ### 7. Verify
 - [ ] npm: https://www.npmjs.com/package/oh-my-codex
-- [ ] GitHub: https://github.com/Yeachan-Heo/oh-my-codex/releases
+- [ ] GitHub: https://github.com/sigridjineth/oh-my-codex/releases
 
 ## Version Files Reference
 

@@ -29,7 +29,7 @@ Complete reference for oh-my-codex. For quick start, see the main [README.md](..
 
 ```bash
 # Step 1: Add the marketplace
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 
 # Step 2: Install the plugin
 /plugin install oh-my-codex
@@ -708,7 +708,7 @@ To manually update, re-run the plugin install command or use Codex's built-in up
 ### Uninstall
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/main/scripts/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sigridjineth/oh-my-codex/main/scripts/uninstall.sh | bash
 ```
 
 Or manually:

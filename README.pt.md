@@ -4,15 +4,14 @@
 
 [![npm version](https://img.shields.io/npm/v/oh-my-codex?color=cb3837)](https://www.npmjs.com/package/oh-my-codex)
 [![npm downloads](https://img.shields.io/npm/dm/oh-my-codex?color=blue)](https://www.npmjs.com/package/oh-my-codex)
-[![GitHub stars](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=flat&color=yellow)](https://github.com/Yeachan-Heo/oh-my-codex/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/sigridjineth/oh-my-codex?style=flat&color=yellow)](https://github.com/sigridjineth/oh-my-codex/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-red?style=flat&logo=github)](https://github.com/sponsors/Yeachan-Heo)
 
 **Orquestração multiagente para Codex. Curva de aprendizado zero.**
 
 *Não aprenda Codex. Só use OMC.*
 
-[Começar Rápido](#início-rápido) • [Documentação](https://yeachan-heo.github.io/oh-my-codex-website) • [Guia de Migração](docs/MIGRATION.md)
+[Começar Rápido](#início-rápido) • [Documentação](https://sigridjineth.github.io/oh-my-codex-website) • [Guia de Migração](docs/MIGRATION.md)
 
 ---
 
@@ -20,7 +19,7 @@
 
 **Passo 1: Instale**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -102,7 +101,7 @@ Se você tiver problemas depois de atualizar, limpe o cache antigo do plugin:
 ## Recursos
 
 ### Modos de Orquestração
-Múltiplas estratégias para diferentes casos de uso — da orquestração com Team até refatoração com eficiência de tokens. [Saiba mais →](https://yeachan-heo.github.io/oh-my-codex-website/docs.html#execution-modes)
+Múltiplas estratégias para diferentes casos de uso — da orquestração com Team até refatoração com eficiência de tokens. [Saiba mais →](https://sigridjineth.github.io/oh-my-codex-website/docs.html#execution-modes)
 
 | Modo | O que é | Usar para |
 |------|---------|-----------|
@@ -191,7 +190,7 @@ Comportamento das tags:
 
 - **[Referência Completa](docs/REFERENCE.md)** - Documentação completa de recursos
 - **[Monitoramento de Performance](docs/PERFORMANCE-MONITORING.md)** - Rastreamento de agentes, debugging e otimização
-- **[Website](https://yeachan-heo.github.io/oh-my-codex-website)** - Guias interativos e exemplos
+- **[Website](https://sigridjineth.github.io/oh-my-codex-website)** - Guias interativos e exemplos
 - **[Guia de Migração](docs/MIGRATION.md)** - Upgrade a partir da v2.x
 - **[Arquitetura](docs/ARCHITECTURE.md)** - Como funciona por baixo dos panos
 
@@ -231,24 +230,4 @@ MIT
 
 ## Histórico de Stars
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#Yeachan-Heo/oh-my-codex&type=date&legend=top-left)
-
-## 💖 Apoie Este Projeto
-
-Se o Oh-My-Codex ajuda no seu fluxo de trabalho, considere patrocinar:
-
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge&logo=github)](https://github.com/sponsors/Yeachan-Heo)
-
-### Por que patrocinar?
-
-- Manter o desenvolvimento ativo
-- Suporte prioritário para patrocinadores
-- Influenciar o roadmap e os recursos
-- Ajudar a manter o projeto livre e de código aberto
-
-### Outras formas de ajudar
-
-- ⭐ Dar star no repositório
-- 🐛 Reportar bugs
-- 💡 Sugerir recursos
-- 📝 Contribuir com código
+[![Star History Chart](https://api.star-history.com/svg?repos=sigridjineth/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#sigridjineth/oh-my-codex&type=date&legend=top-left)

@@ -85,7 +85,7 @@ export function isUserAbort(context) {
  * Blocking these stops causes a deadlock: can't compact because can't stop,
  * can't continue because context is full.
  *
- * See: https://github.com/Yeachan-Heo/oh-my-codex/issues/213
+ * See: https://github.com/sigridjineth/oh-my-codex/issues/213
  */
 export function isContextLimitStop(context) {
     if (!context)

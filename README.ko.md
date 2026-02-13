@@ -4,15 +4,14 @@
 
 [![npm version](https://img.shields.io/npm/v/oh-my-codex?color=cb3837)](https://www.npmjs.com/package/oh-my-codex)
 [![npm downloads](https://img.shields.io/npm/dm/oh-my-codex?color=blue)](https://www.npmjs.com/package/oh-my-codex)
-[![GitHub stars](https://img.shields.io/github/stars/Yeachan-Heo/oh-my-codex?style=flat&color=yellow)](https://github.com/Yeachan-Heo/oh-my-codex/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/sigridjineth/oh-my-codex?style=flat&color=yellow)](https://github.com/sigridjineth/oh-my-codex/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-red?style=flat&logo=github)](https://github.com/sponsors/Yeachan-Heo)
 
 **Codex를 위한 멀티 에이전트 오케스트레이션. 학습 곡선 제로.**
 
 *Codex를 배우지 마세요. 그냥 OMC를 쓰세요.*
 
-[시작하기](#빠른-시작) • [문서](https://yeachan-heo.github.io/oh-my-codex-website) • [마이그레이션 가이드](docs/MIGRATION.md)
+[시작하기](#빠른-시작) • [문서](https://sigridjineth.github.io/oh-my-codex-website) • [마이그레이션 가이드](docs/MIGRATION.md)
 
 ---
 
@@ -20,7 +19,7 @@
 
 **Step 1: 설치**
 ```bash
-/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-codex
+/plugin marketplace add https://github.com/sigridjineth/oh-my-codex
 /plugin install oh-my-codex
 ```
 
@@ -77,7 +76,7 @@ autopilot: build a REST API for managing tasks
 ## 기능
 
 ### 실행 모드
-다양한 사용 사례를 위한 여러 전략 - 완전 자율 빌드부터 토큰 효율적인 리팩토링까지. [자세히 보기 →](https://yeachan-heo.github.io/oh-my-codex-website/docs.html#execution-modes)
+다양한 사용 사례를 위한 여러 전략 - 완전 자율 빌드부터 토큰 효율적인 리팩토링까지. [자세히 보기 →](https://sigridjineth.github.io/oh-my-codex-website/docs.html#execution-modes)
 
 | 모드 | 속도 | 용도 |
 |------|-------|---------|
@@ -194,7 +193,7 @@ export OMC_SLACK_WEBHOOK_URL="your_webhook_url"
 
 - **[전체 레퍼런스](docs/REFERENCE.md)** - 완전한 기능 문서
 - **[성능 모니터링](docs/PERFORMANCE-MONITORING.md)** - 에이전트 추적, 디버깅 및 최적화
-- **[웹사이트](https://yeachan-heo.github.io/oh-my-codex-website)** - 인터랙티브 가이드와 예제
+- **[웹사이트](https://sigridjineth.github.io/oh-my-codex-website)** - 인터랙티브 가이드와 예제
 - **[마이그레이션 가이드](docs/MIGRATION.md)** - v2.x에서 업그레이드
 - **[아키텍처](docs/ARCHITECTURE.md)** - 내부 작동 원리
 
@@ -234,24 +233,4 @@ MIT
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#Yeachan-Heo/oh-my-codex&type=date&legend=top-left)
-
-## 💖 이 프로젝트 후원하기
-
-Oh-My-Codex가 당신의 워크플로우에 도움이 된다면, 후원을 고려해주세요:
-
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge&logo=github)](https://github.com/sponsors/Yeachan-Heo)
-
-### 왜 후원해야 하나요?
-
-- 활발한 개발 유지
-- 후원자를 위한 우선 지원
-- 로드맵 및 기능에 영향력 행사
-- 무료 오픈소스 유지 지원
-
-### 다른 도움 방법
-
-- ⭐ 리포지토리에 Star 주기
-- 🐛 버그 리포트
-- 💡 기능 제안
-- 📝 코드 기여
+[![Star History Chart](https://api.star-history.com/svg?repos=sigridjineth/oh-my-codex&type=date&legend=top-left)](https://www.star-history.com/#sigridjineth/oh-my-codex&type=date&legend=top-left)

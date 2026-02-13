@@ -216,7 +216,7 @@ fi
 # Download fresh OMC content to temp file
 TEMP_OMC=$(mktemp /tmp/omc-claude-XXXXXX.md)
 trap 'rm -f "$TEMP_OMC"' EXIT
-curl -fsSL "https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/main/docs/CODEX.md" -o "$TEMP_OMC"
+curl -fsSL "https://raw.githubusercontent.com/sigridjineth/oh-my-codex/main/docs/CODEX.md" -o "$TEMP_OMC"
 
 if [ ! -s "$TEMP_OMC" ]; then
   echo "ERROR: Failed to download CODEX.md. Aborting."
@@ -291,7 +291,7 @@ fi
 
 **FALLBACK** if curl fails:
 Tell user to manually download from:
-https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/main/docs/CODEX.md
+https://raw.githubusercontent.com/sigridjineth/oh-my-codex/main/docs/CODEX.md
 
 ### Verify Plugin Installation
 
@@ -355,7 +355,7 @@ fi
 # Download fresh OMC content to temp file
 TEMP_OMC=$(mktemp /tmp/omc-claude-XXXXXX.md)
 trap 'rm -f "$TEMP_OMC"' EXIT
-curl -fsSL "https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/main/docs/CODEX.md" -o "$TEMP_OMC"
+curl -fsSL "https://raw.githubusercontent.com/sigridjineth/oh-my-codex/main/docs/CODEX.md" -o "$TEMP_OMC"
 
 if [ ! -s "$TEMP_OMC" ]; then
   echo "ERROR: Failed to download CODEX.md. Aborting."
@@ -1034,7 +1034,7 @@ Use the AskUserQuestion tool to prompt the user:
 If user chooses "Yes, star it!":
 
 ```bash
-gh api -X PUT /user/starred/Yeachan-Heo/oh-my-codex 2>/dev/null && echo "Thanks for starring! ⭐" || true
+gh api -X PUT /user/starred/sigridjineth/oh-my-codex 2>/dev/null && echo "Thanks for starring! ⭐" || true
 ```
 
 **Note:** Fail silently if the API call doesn't work - never block setup completion.
@@ -1044,7 +1044,7 @@ gh api -X PUT /user/starred/Yeachan-Heo/oh-my-codex 2>/dev/null && echo "Thanks 
 ```bash
 echo ""
 echo "If you enjoy oh-my-codex, consider starring the repo:"
-echo "  https://github.com/Yeachan-Heo/oh-my-codex"
+echo "  https://github.com/sigridjineth/oh-my-codex"
 echo ""
 ```
 
@@ -1143,5 +1143,5 @@ EXAMPLES:
   /oh-my-codex:omc-setup --global  # Update all projects
   /oh-my-codex:omc-setup --force   # Re-run full setup wizard
 
-For more info: https://github.com/Yeachan-Heo/oh-my-codex
+For more info: https://github.com/sigridjineth/oh-my-codex
 ```
